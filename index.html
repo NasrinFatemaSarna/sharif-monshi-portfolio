@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharif Monshi — Creative Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,900&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">
+      <svg viewBox="0 0 831.46 485.01" xmlns="http://www.w3.org/2000/svg">
+        <path style="fill:#C6FF33" d="M831.46,73.68c0,36.96-387.16,411.5-469.04,411.33-30.58,0-53.46-24.4-53.46-54.5v-.06c.13-73.68,22.02-90.22,25.3-167.01.05-15.04-12.21-22.01-22.86-20.79-1.71.19-3.36.24-4.95.64C223.37,256.66,40.31,419.09,7.62,419.11,2.99,419.11,0,414.98,0,411.33.01,374.39,373.87,0,448.31,0c20.72,0,33.93,17.31,33.27,34.56.06,12.96-25.42,127.64-26.7,174.11-.32,20.5,15.98,33.81,33.41,33.81,68.29,0,277.45-176.58,335.39-176.58,4.02,0,7.78,3.25,7.78,7.78Z"/>
+      </svg>
+    </div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <span class="loader-pct" id="loaderPct">0%</span>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <svg viewBox="0 0 831.46 485.01" xmlns="http://www.w3.org/2000/svg">
+        <path d="M831.46,73.68c0,36.96-387.16,411.5-469.04,411.33-30.58,0-53.46-24.4-53.46-54.5v-.06c.13-73.68,22.02-90.22,25.3-167.01.05-15.04-12.21-22.01-22.86-20.79-1.71.19-3.36.24-4.95.64C223.37,256.66,40.31,419.09,7.62,419.11,2.99,419.11,0,414.98,0,411.33.01,374.39,373.87,0,448.31,0c20.72,0,33.93,17.31,33.27,34.56.06,12.96-25.42,127.64-26.7,174.11-.32,20.5,15.98,33.81,33.41,33.81,68.29,0,277.45-176.58,335.39-176.58,4.02,0,7.78,3.25,7.78,7.78Z"/>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"      class="mob-link">About</a></li>
+      <li><a href="#skills"     class="mob-link">Skills</a></li>
+      <li><a href="#work"       class="mob-link">Work</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#contact"    class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SECTION 1 — HERO
+  ═══════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-v"></div>
+      <div class="blob blob-l"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-left">
+      <div class="hero-label reveal-left">
+        <span class="pulse-dot"></span>
+        Available for Work &nbsp;·&nbsp; Dhaka, BD
+      </div>
+
+      <h1 class="hero-name" id="heroName" aria-label="Sharif Monshi">
+        <span class="name-row" id="nameFirst"></span>
+        <span class="name-row" id="nameLast"></span>
+      </h1>
+      <div class="hero-underline"></div>
+
+      <p class="hero-tagline reveal-up">
+        Turning ideas into <em>clear, memorable visuals</em> through<br>
+        smart branding, clean design &amp; thoughtful problem-solving.
+      </p>
+
+      <div class="hero-roles reveal-up" style="--d:.2s">
+        <span class="roles-lbl">Specialised in</span>
+        <div class="ticker-wrap">
+          <div class="ticker-inner" id="ticker">
+            <span>Logo &amp; Brand Design</span>
+            <span>Social Media Design</span>
+            <span>Packaging &amp; Labels</span>
+            <span>Motion &amp; After Effects</span>
+            <span>Logo &amp; Brand Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-btns reveal-up" style="--d:.35s">
+        <a href="images/cv.png"    class="btn btn-lime">View Portfolio</a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+
+      <div class="hero-stats reveal-up" style="--d:.5s">
+        <div class="s-item">
+          <span class="s-num" data-target="7">0</span>
+          <span class="s-lbl">Yrs Experience</span>
+        </div>
+        <div class="s-divider"></div>
+        <div class="s-item">
+          <span class="s-num" data-target="120">0</span>
+          <span class="s-lbl">Projects Delivered</span>
+        </div>
+        <div class="s-divider"></div>
+        <div class="s-item">
+          <span class="s-num" data-target="40">0</span>
+          <span class="s-lbl">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-wrapper reveal-photo">
+        <div class="orbit-ring">
+          <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="80" cy="80" r="75" stroke="rgba(198,255,51,.18)" stroke-width="1" stroke-dasharray="5 9" fill="none"/>
+            <circle cx="80" cy="5" r="5" fill="#C6FF33"/>
+          </svg>
+        </div>
+        <div class="photo-frame">
+          <img src="images/Sharif Monshi 2.jpg" alt="Sharif Monshi" class="photo-img" />
+          <div class="photo-overlay"></div>
+          <div class="scan-line"></div>
+        </div>
+        <div class="photo-badge">✦ Creative Designer</div>
+        <div class="photo-tag">Dhaka, BD</div>
+      </div>
+    </div>
+
+    <div class="scroll-ind">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 2 — ABOUT
+  ═══════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="section-tag reveal-left">02 / About Me</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-heading reveal-up">
+          Crafting Identity,<br><em>One Pixel at a Time.</em>
+        </h2>
+        <p class="about-body reveal-up" style="--d:.15s">
+          I'm <strong>Sharif Monshi</strong>, a dedicated Creative Graphic Designer based in Uttara, Dhaka.
+          With over 7 years of turning complex ideas into bold visual stories, I specialise in
+          brand identity, packaging design, and digital media that actually connects with people.
+        </p>
+        <p class="about-body reveal-up" style="--d:.25s">
+          Currently pursuing B.A. in Govt. &amp; Politics at Shanto-Mariam University while
+          continuously growing my craft — because great design never stops learning.
+        </p>
+        <div class="about-pills reveal-up" style="--d:.35s">
+          <span class="pill">Photoshop</span>
+          <span class="pill">Illustrator</span>
+          <span class="pill">Figma</span>
+          <span class="pill">After Effects</span>
+          <span class="pill">Branding</span>
+          <span class="pill">Typography</span>
+        </div>
+        <a href="#contact" class="btn btn-lime reveal-up" style="--d:.45s;display:inline-block;margin-top:2rem">Get In Touch</a>
+      </div>
+      <div class="about-right reveal-right">
+        <div class="about-card">
+          <span class="about-card-num">01</span>
+          <h3>Brand Identity</h3>
+          <p>Full-cycle brand creation — strategy, logo, colour, type &amp; guidelines.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-card-num">02</span>
+          <h3>Social Media</h3>
+          <p>Scroll-stopping content design tailored to platform &amp; audience.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-card-num">03</span>
+          <h3>Packaging &amp; Label</h3>
+          <p>Shelf-ready packaging design with print-ready precision.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-card-num">04</span>
+          <h3>Motion Design</h3>
+          <p>Animated logos, intros, and explainer visuals in After Effects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 3 — SKILLS
+  ═══════════════════════════════════ -->
+  <section class="skills-sec section" id="skills">
+    <div class="section-tag reveal-left">03 / Skills</div>
+    <h2 class="section-heading reveal-up">Tools &amp; <em>Expertise</em></h2>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal-up" style="--d:.1s">
+        <h3 class="skill-group-title">Professional</h3>
+        <div class="skill-bars">
+          <div class="skill-bar" data-pct="95"><span>Logo &amp; Branding Design</span><div class="bar"><div class="bar-fill"></div></div></div>
+          <div class="skill-bar" data-pct="88"><span>Social Media Design</span><div class="bar"><div class="bar-fill"></div></div></div>
+          <div class="skill-bar" data-pct="82"><span>Packaging &amp; Label</span><div class="bar"><div class="bar-fill"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal-up" style="--d:.2s">
+        <h3 class="skill-group-title">Software</h3>
+        <div class="skill-bars">
+          <div class="skill-bar" data-pct="96"><span>Photoshop</span><div class="bar"><div class="bar-fill"></div></div></div>
+          <div class="skill-bar" data-pct="90"><span>Illustrator</span><div class="bar"><div class="bar-fill"></div></div></div>
+          <div class="skill-bar" data-pct="80"><span>Figma</span><div class="bar"><div class="bar-fill"></div></div></div>
+          <div class="skill-bar" data-pct="72"><span>After Effects</span><div class="bar"><div class="bar-fill"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal-up" style="--d:.3s">
+        <h3 class="skill-group-title">Communication</h3>
+        <div class="skill-circles">
+          <div class="skill-circle" data-pct="92">
+            <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="circle-bg"/><circle cx="40" cy="40" r="34" class="circle-fg" id="sc1"/></svg>
+            <span class="sc-label">Ownership</span>
+          </div>
+          <div class="skill-circle" data-pct="87">
+            <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="circle-bg"/><circle cx="40" cy="40" r="34" class="circle-fg" id="sc2"/></svg>
+            <span class="sc-label">Leadership</span>
+          </div>
+          <div class="skill-circle" data-pct="78">
+            <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="circle-bg"/><circle cx="40" cy="40" r="34" class="circle-fg" id="sc3"/></svg>
+            <span class="sc-label">Teamwork</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 4 — WORK / PORTFOLIO
+  ═══════════════════════════════════ -->
+  <section class="work section" id="work">
+    <div class="section-tag reveal-left">04 / Portfolio</div>
+    <h2 class="section-heading reveal-up">Selected <em>Work</em></h2>
+
+    <div class="work-filter reveal-up" style="--d:.1s">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="brand">Branding</button>
+      <button class="filter-btn" data-filter="social">Social</button>
+      <button class="filter-btn" data-filter="package">Packaging</button>
+    </div>
+
+    <div class="work-grid" id="workGrid">
+      <div class="work-card reveal-up" data-cat="brand" style="--d:.1s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#7D39EB22,#C6FF3322)">
+          <div class="work-card-icon">✦</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Brand Identity</span>
+          <h3>Adefi Ltd. Rebrand</h3>
+          <p>Full brand refresh — logo, stationery &amp; brand guide for a Dhaka creative agency.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+      <div class="work-card reveal-up" data-cat="social" style="--d:.2s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#C6FF3322,#7D39EB22)">
+          <div class="work-card-icon">◆</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Social Media</span>
+          <h3>Creative Digital Sign</h3>
+          <p>Monthly social content system for a digital signage company in Uttara.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+      <div class="work-card reveal-up" data-cat="package" style="--d:.3s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#00000044,#7D39EB33)">
+          <div class="work-card-icon">▲</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Packaging</span>
+          <h3>Closet Cloud Labels</h3>
+          <p>Premium clothing label &amp; hang-tag system for a fashion-forward boutique.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+      <div class="work-card reveal-up" data-cat="brand" style="--d:.15s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#C6FF3311,#00000055)">
+          <div class="work-card-icon">◉</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Brand Identity</span>
+          <h3>Nevoe Personal Brand</h3>
+          <p>Complete personal branding system with logo suite, colour palette &amp; type.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+      <div class="work-card reveal-up" data-cat="social" style="--d:.25s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#7D39EB33,#C6FF3311)">
+          <div class="work-card-icon">⬡</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Social Media</span>
+          <h3>Campaign Series</h3>
+          <p>Seasonal campaign visuals for an e-commerce brand across 5 platforms.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+      <div class="work-card reveal-up" data-cat="package" style="--d:.35s">
+        <div class="work-card-img" style="background:linear-gradient(135deg,#C6FF3322,#00000044)">
+          <div class="work-card-icon">✿</div>
+        </div>
+        <div class="work-card-body">
+          <span class="work-cat">Packaging</span>
+          <h3>Organic Skincare Line</h3>
+          <p>Eco-conscious packaging with earthy tones and botanical illustration.</p>
+        </div>
+        <a href="#" class="work-card-link">View Case →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 5 — EXPERIENCE & EDUCATION
+  ═══════════════════════════════════ -->
+  <section class="exp section" id="experience">
+    <div class="section-tag reveal-left">05 / Journey</div>
+    <h2 class="section-heading reveal-up">Experience &amp; <em>Education</em></h2>
+
+    <div class="timeline-grid">
+      <div class="timeline-col">
+        <h3 class="timeline-col-title reveal-up">Work History</h3>
+        <div class="timeline">
+          <div class="tl-item reveal-up" style="--d:.05s">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <span class="tl-date">Dec 2024 – Jul 2025</span>
+              <h4>Graphic Designer</h4>
+              <p>Adefi Ltd., Banani, Dhaka</p>
+            </div>
+          </div>
+          <div class="tl-item reveal-up" style="--d:.15s">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <span class="tl-date">Aug 2022 – Jul 2024</span>
+              <h4>Graphic Designer</h4>
+              <p>Creative Digital Sign, Uttara, Dhaka</p>
+            </div>
+          </div>
+          <div class="tl-item reveal-up" style="--d:.25s">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <span class="tl-date">Nov 2019 – Jun 2021</span>
+              <h4>Logistic Executive</h4>
+              <p>Closet Cloud, Uttara, Dhaka</p>
+            </div>
+          </div>
+          <div class="tl-item reveal-up" style="--d:.35s">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <span class="tl-date">Mar 2017 – Oct 2018</span>
+              <h4>IT Officer</h4>
+              <p>Grameenphone LTD. Distribution (Kasba, Cumilla)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-col">
+        <h3 class="timeline-col-title reveal-up" style="--d:.1s">Education &amp; Certs</h3>
+        <div class="timeline">
+          <div class="tl-item tl-edu reveal-up" style="--d:.1s">
+            <div class="tl-dot tl-dot-v"></div>
+            <div class="tl-body">
+              <span class="tl-date">Final Year (4th) — Ongoing 2025</span>
+              <h4>B.A. in Govt. &amp; Politics</h4>
+              <p>Shanto-Mariam University and Creative Technology, Dhaka</p>
+            </div>
+          </div>
+          <div class="tl-item tl-edu reveal-up" style="--d:.2s">
+            <div class="tl-dot tl-dot-v"></div>
+            <div class="tl-body">
+              <span class="tl-date">Certification</span>
+              <h4>Professional Graphic Design</h4>
+              <p>Creatieer IT Institute</p>
+            </div>
+          </div>
+          <div class="tl-item tl-edu reveal-up" style="--d:.3s">
+            <div class="tl-dot tl-dot-v"></div>
+            <div class="tl-body">
+              <span class="tl-date">Certification</span>
+              <h4>Storytelling Course</h4>
+              <p>Intern Academy</p>
+            </div>
+          </div>
+          <div class="tl-item tl-edu reveal-up" style="--d:.4s">
+            <div class="tl-dot tl-dot-v"></div>
+            <div class="tl-body">
+              <span class="tl-date">Languages</span>
+              <h4>Bengali — Native &nbsp;|&nbsp; English — Intermediate</h4>
+              <p>Permanent Address: Debidwar, Cumilla</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 6 — TESTIMONIALS / REFERENCES
+  ═══════════════════════════════════ -->
+  <section class="refs section" id="refs">
+    <div class="section-tag reveal-left">06 / References</div>
+    <h2 class="section-heading reveal-up">What <em>They Say</em></h2>
+
+    <div class="refs-grid">
+      <div class="ref-card reveal-up" style="--d:.1s">
+        <div class="ref-quote">❝</div>
+        <p>Sharif has an exceptional eye for brand consistency. His work on our identity system elevated our agency's entire market presence.</p>
+        <div class="ref-person">
+          <div class="ref-avatar">SA</div>
+          <div>
+            <strong>MD Sabbir Ahammed</strong>
+            <span>Creative Director, Brand Station</span>
+          </div>
+        </div>
+        <div class="ref-contact">M: +8801825-788869 &nbsp;·&nbsp; E: sabbir0051bs@gmail.com</div>
+      </div>
+      <div class="ref-card reveal-up" style="--d:.2s">
+        <div class="ref-quote">❝</div>
+        <p>A rare combination of technical skill and creative thinking. Sharif consistently delivered beyond expectations under tight deadlines.</p>
+        <div class="ref-person">
+          <div class="ref-avatar ref-avatar-v">MR</div>
+          <div>
+            <strong>DR. MD. Mujanur Rahman</strong>
+            <span>Head of Department, Govt. &amp; Politics — Shanto-Mariam</span>
+          </div>
+        </div>
+        <div class="ref-contact">M: +8801711-243217 &nbsp;·&nbsp; E: m.mujanur80@yahoo.com</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SECTION 7 — CONTACT
+  ═══════════════════════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="section-tag reveal-left">07 / Contact</div>
+    <h2 class="section-heading reveal-up">Let's <em>Build Together</em></h2>
+    <p class="contact-sub reveal-up" style="--d:.1s">Have a project in mind? I'd love to hear about it.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="c-item">
+          <span class="c-icon">📍</span>
+          <div><strong>Location</strong><br>Uttara, Dhaka, Bangladesh</div>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">📞</span>
+          <div><strong>Phone</strong><br>+8801710-161020</div>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">✉</span>
+          <div><strong>Email</strong><br>sharifmonshi2511@gmail.com</div>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">🔗</span>
+          <div><strong>Behance</strong><br>https://beacons.ai/sharifmonshi25</div>
+        </div>
+        <div class="contact-avail">
+          <span class="pulse-dot"></span>
+          Currently available for freelance &amp; full-time roles
+        </div>
+      </div>
+
+      <form class="contact-form reveal-right" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="john@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Logo design project" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-lime btn-full">Send Message ✦</button>
+        <div class="form-success" id="formSuccess">✓ Message sent! I'll reply within 24 hours.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <svg viewBox="0 0 831.46 485.01" xmlns="http://www.w3.org/2000/svg">
+          <path d="M831.46,73.68c0,36.96-387.16,411.5-469.04,411.33-30.58,0-53.46-24.4-53.46-54.5v-.06c.13-73.68,22.02-90.22,25.3-167.01.05-15.04-12.21-22.01-22.86-20.79-1.71.19-3.36.24-4.95.64C223.37,256.66,40.31,419.09,7.62,419.11,2.99,419.11,0,414.98,0,411.33.01,374.39,373.87,0,448.31,0c20.72,0,33.93,17.31,33.27,34.56.06,12.96-25.42,127.64-26.7,174.11-.32,20.5,15.98,33.81,33.41,33.81,68.29,0,277.45-176.58,335.39-176.58,4.02,0,7.78,3.25,7.78,7.78Z"/>
+        </svg>
+        <span>Sharif Monshi</span>
+      </div>
+      <p class="footer-copy">© 2025 Sharif Monshi. All rights reserved. Designed with ✦ in Dhaka.</p>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
